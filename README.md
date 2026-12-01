@@ -187,7 +187,7 @@ decided that it has value.
 - [Angular Decentralized Application with Embark](https://github.com/enten/embark-angular)
 - [Settle : Decentralized Finance Operating System](http://settle.finance)
 - [Dapped : Dapps & Games Due Diligence & Reviews](http://dapped.io)
-
+- [Reinvote : Community prize pool on Arbitrum where Chainlink VRF draws 8 finalists who vote to split or continue](https://reinvote.com)
 
 #### Related Resources
 - [Awesome p2p](https://github.com/kgryte/awesome-peer-to-peer)
