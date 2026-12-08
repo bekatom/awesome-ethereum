@@ -96,6 +96,7 @@ decided that it has value.
 - [Octav: Multi-chain crypto portfolio tracking API](https://octav.fi/api) - Multi-chain crypto portfolio tracking API. Track wallet holdings, DeFi protocol positions, transaction history, and token analytics across 20+ blockchains.
 - [OpenChainBench: Independent open-source benchmarks for Ethereum and L2 RPC providers, gas oracles, and L2 finality across 22 chains. CC BY 4.0 data.](https://openchainbench.com)
 - [Envio: Multichain blockchain indexer (HyperIndex) and blockchain data API (HyperSync) for EVM chains.](https://envio.dev)
+- [erc8441-ts: TypeScript ERC-8441 post-quantum stealth addresses (ML-KEM-768 + secp256k1), ERC-5564 and ERC-6538 helpers, and a 19-case conformance suite for any implementation. MIT.](https://github.com/siriusthemaster/erc8441-ts)
 
 
 
