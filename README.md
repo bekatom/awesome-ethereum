@@ -100,6 +100,8 @@ decided that it has value.
 
 
 
+- [BaseFee Optimizer](https://manidots.github.io/base-fee-optimizer/): Real-time Base L2 vs Ethereum L1 gas tracker and interactive transaction fee savings calculator.
+
 #### Where do I start?
 - [Download the wallet and build your own cryptocurrency](https://blog.ethereum.org/2015/12/03/how-to-build-your-own-cryptocurrency/)
 - [Using the Wallet part 2: build a Democratic Autonomous Organisation](https://blog.ethereum.org/2015/12/04/ethereum-in-practice-part-2-how-to-build-a-better-democracy-in-under-a-100-lines-of-code/)
