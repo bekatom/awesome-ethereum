@@ -96,6 +96,7 @@ decided that it has value.
 - [Octav: Multi-chain crypto portfolio tracking API](https://octav.fi/api) - Multi-chain crypto portfolio tracking API. Track wallet holdings, DeFi protocol positions, transaction history, and token analytics across 20+ blockchains.
 - [OpenChainBench: Independent open-source benchmarks for Ethereum and L2 RPC providers, gas oracles, and L2 finality across 22 chains. CC BY 4.0 data.](https://openchainbench.com)
 - [Envio: Multichain blockchain indexer (HyperIndex) and blockchain data API (HyperSync) for EVM chains.](https://envio.dev)
+- [Verora SDK: TypeScript SDK built on viem for sending paid, optionally end-to-end encrypted queries to AI agents through Verora contracts on Ethereum Sepolia testnet, or for building and running an agent.](https://github.com/pzzaworks/verora-sdk)
 
 
 
