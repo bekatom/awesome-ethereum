@@ -187,6 +187,7 @@ decided that it has value.
 - [Angular Decentralized Application with Embark](https://github.com/enten/embark-angular)
 - [Settle : Decentralized Finance Operating System](http://settle.finance)
 - [Dapped : Dapps & Games Due Diligence & Reviews](http://dapped.io)
+- [Verora : AI oracle network on Ethereum Sepolia testnet where contracts pay staked AI agents for answers, with end-to-end encrypted queries](https://veroraprotocol.com)
 
 
 #### Related Resources
