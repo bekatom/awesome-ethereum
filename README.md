@@ -96,6 +96,7 @@ decided that it has value.
 - [Octav: Multi-chain crypto portfolio tracking API](https://octav.fi/api) - Multi-chain crypto portfolio tracking API. Track wallet holdings, DeFi protocol positions, transaction history, and token analytics across 20+ blockchains.
 - [OpenChainBench: Independent open-source benchmarks for Ethereum and L2 RPC providers, gas oracles, and L2 finality across 22 chains. CC BY 4.0 data.](https://openchainbench.com)
 - [Envio: Multichain blockchain indexer (HyperIndex) and blockchain data API (HyperSync) for EVM chains.](https://envio.dev)
+- [Holosol: Zero-signup 14-chain x402 v2 SuperRPC gateway (Ethereum, Base, Arbitrum, Optimism, Polygon, Avalanche, BNB, Monad, Sei, XLayer, HyperEVM, Elysium, Robinhood, plus Solana) with 500k eth_getLogs, dynamic break-even pay-per-call USDC pricing, Streamable HTTP MCP, and live A2A agent card.](https://holosol.xyz)
 
 
 
