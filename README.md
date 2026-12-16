@@ -109,6 +109,7 @@ decided that it has value.
 - [Programming Community Curated Resources for learning Solidity](https://hackr.io/tutorials/learn-solidity)
 - [Syllabus Ethereum](https://novicedock.com/learn/cryptocurrency/ethereum)
 - [useWeb3 - Learn web3 development](https://www.useweb3.xyz/)
+- [Ethereum and DeFi learning path](https://chainhandbook.com/learn/paths/ethereum-and-defi/) - Free 10-lesson, plain-English course for non-developers (wallets, gas, staking, layer 2s, DeFi risks) with a short quiz after each lesson; no sign-up.
 - [Storing Data on Ethereum Blockchain With Node.js](https://betterprogramming.pub/storing-data-on-ethereum-blockchain-with-node-js-643cb2961ebc)
 
 #### Blogs & Article threads
