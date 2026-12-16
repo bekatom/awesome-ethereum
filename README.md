@@ -65,6 +65,7 @@ decided that it has value.
 - [Cryptocurrency Alerting: Blockchain Monitoring & Alerts](https://cryptocurrencyalerting.com/blockchain-alerts.html)
 - [3xpl: Fastest ad-free universal block explorer](https://3xpl.com)
 - [Blockchair: Universal blockchain explorer and search engine](https://blockchair.com)
+- [Codex Scan](https://scan.codex.io/eth) - Ethereum block explorer with decoded calls, event logs and token transfers.
 - [Address Checker: Identify malicious addresses and spam tokens](https://bac.nader.io)
 - [Arbitrage Inception: Cross-Chain Bridge & Swap Interface](https://arbitrage-inc.exchange/bridge) - Open-source cross-chain bridge and DeFi swap interface supporting Ethereum, BNB Chain, and Solana routing via Mayan Finance ([source code](https://github.com/arbincept/Arb-Inc-All-in-Dex))
 
