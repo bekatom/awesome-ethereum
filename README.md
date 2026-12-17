@@ -67,6 +67,7 @@ decided that it has value.
 - [Blockchair: Universal blockchain explorer and search engine](https://blockchair.com)
 - [Address Checker: Identify malicious addresses and spam tokens](https://bac.nader.io)
 - [Arbitrage Inception: Cross-Chain Bridge & Swap Interface](https://arbitrage-inc.exchange/bridge) - Open-source cross-chain bridge and DeFi swap interface supporting Ethereum, BNB Chain, and Solana routing via Mayan Finance ([source code](https://github.com/arbincept/Arb-Inc-All-in-Dex))
+- [Post-Quantum Blockchains: Ethereum](https://balance0014.github.io/post-quantum-blockchains/chains/ethereum/) - Dated, source-linked rating of Ethereum's post-quantum signature status, drawn from public code and official proposals.
 
 #### Ethereum Clients
 - [py-ethclient](https://github.com/tokamak-network/py-ethclient) - Python Ethereum execution client built from scratch — EVM (140+ opcodes), RLPx, eth/68, snap/1, full & snap sync, Engine API, and JSON-RPC.
