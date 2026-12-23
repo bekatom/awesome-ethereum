@@ -62,6 +62,7 @@ decided that it has value.
 - [MyCrypto: Browser Based Wallet](https://mycrypto.com/)
 - [Oath Wallet: Ethereum wallet for iPhone and iPad](https://oathwallet.org/)
 - [DeBank: Browser Based DeFi Wallet and DeFi analytics](https://debank.com/)
+- [Fluid: Open-source, non-custodial, seed-phrase-only multi-chain wallet with swaps and Bitcoin Lightning, legally-minimal-KYC](https://fluidwallet.dpdns.org)
 - [Cryptocurrency Alerting: Blockchain Monitoring & Alerts](https://cryptocurrencyalerting.com/blockchain-alerts.html)
 - [3xpl: Fastest ad-free universal block explorer](https://3xpl.com)
 - [Blockchair: Universal blockchain explorer and search engine](https://blockchair.com)
