@@ -193,3 +193,5 @@ decided that it has value.
 - [Awesome p2p](https://github.com/kgryte/awesome-peer-to-peer)
 - [Awesome Decentralized](https://github.com/steve-vincent/awesome-decentralized)
 - [ConcourseQ : Open Community Sourced Blockchain & ICO Due Diligence Platform](https://concourseq.io/)
+
+- [Awesome Ethereum AI](https://github.com/dore202eth/awesome-ethereum-ai) - Curated AI x Ethereum resources: EthBench leaderboard, benchmarks, EF AI work, zkAPI, ERC-8004 agents and MCP servers.
