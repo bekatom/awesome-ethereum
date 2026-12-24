@@ -34,8 +34,6 @@ decided that it has value.
 - [Ethstats](https://ethstats.net/)
 - [Ethereum Price](http://ethereumprice.org/)
 
-
-
 #### Market Information
 
 - [Ethereum on Blockmodo](https://blockmodo.com/quotes/ETH)
@@ -51,7 +49,6 @@ decided that it has value.
 - [Devcon0 2014](https://www.youtube.com/watch?v=_BvvUlKDqp0&list=PLJqWcTqh_zKEjpSej3ddtDOKPRGl_7MhS)
 - [Ethereum Online Courses at Classpert](https://classpert.com/ethereum)
 - ["Developing Applications on Ethereum Blockchain" course](https://www.pluralsight.com/courses/blockchain-ethereum-developing-applications)
-
 
 #### Tools
 - [Ethereum Ecosystem](https://www.ethereum-ecosystem.com/)
@@ -97,8 +94,7 @@ decided that it has value.
 - [OpenChainBench: Independent open-source benchmarks for Ethereum and L2 RPC providers, gas oracles, and L2 finality across 22 chains. CC BY 4.0 data.](https://openchainbench.com)
 - [Envio: Multichain blockchain indexer (HyperIndex) and blockchain data API (HyperSync) for EVM chains.](https://envio.dev)
 
-
-
+- [ChainLens Web](https://chainlens-web.dlagdhi.workers.dev) - Free EVM calldata decoder (48+ selectors & 4byte lookup), PUSH-aware bytecode risk inspector across 6 EVM chains, and live Official MCP Registry servers (`io.github.FOBRYN/chainlens-mcp`, `io.github.FOBRYN/chainlens-defi-mcp`).
 
 #### Where do I start?
 - [Download the wallet and build your own cryptocurrency](https://blog.ethereum.org/2015/12/03/how-to-build-your-own-cryptocurrency/)
@@ -187,7 +183,6 @@ decided that it has value.
 - [Angular Decentralized Application with Embark](https://github.com/enten/embark-angular)
 - [Settle : Decentralized Finance Operating System](http://settle.finance)
 - [Dapped : Dapps & Games Due Diligence & Reviews](http://dapped.io)
-
 
 #### Related Resources
 - [Awesome p2p](https://github.com/kgryte/awesome-peer-to-peer)
