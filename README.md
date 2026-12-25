@@ -42,6 +42,7 @@ decided that it has value.
 - [Ethereum on CoinMarketCap](https://coinmarketcap.com/currencies/ethereum/)
 - [Ethereum Market Registry File](https://github.com/Blockmodo/coin_registry/blob/master/coins/ETH.registry.json)
 - [Ethereum on Coinsamba](https://coinsamba.com/pt/bestprice/ETH-USD)
+- [Ethereum on Crypto Papi](https://cryptopapi.dev/en/coins/ethereum) - Price as a median across the exchanges it follows, history, markets and a free price API.
 
 #### Videos
 
