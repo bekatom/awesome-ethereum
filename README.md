@@ -110,6 +110,7 @@ decided that it has value.
 - [Syllabus Ethereum](https://novicedock.com/learn/cryptocurrency/ethereum)
 - [useWeb3 - Learn web3 development](https://www.useweb3.xyz/)
 - [Storing Data on Ethereum Blockchain With Node.js](https://betterprogramming.pub/storing-data-on-ethereum-blockchain-with-node-js-643cb2961ebc)
+- [Token approval checker: how to check and revoke token approvals](https://defitoolsguide.com/blog/how-to-check-and-revoke-token-approvals/)
 
 #### Blogs & Article threads
 - [Rise of the World Computer](http://www.svds.com/ethereum-the-rise-of-the-world-computer/#.Vs3MJboMMl0.facebook)
