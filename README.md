@@ -72,6 +72,7 @@ decided that it has value.
 - [py-ethclient](https://github.com/tokamak-network/py-ethclient) - Python Ethereum execution client built from scratch — EVM (140+ opcodes), RLPx, eth/68, snap/1, full & snap sync, Engine API, and JSON-RPC.
 
 #### Developer Tools
+  - [SwapRail](https://github.com/idioma/swaprail) - Non-custodial DEX swap aggregator for Ethereum and 9 other EVM chains: best-route quotes and unsigned swap transactions via web app, REST API, and MCP server (MIT).
 - [Remix: IDE for writing Solidity Smart Contracts](http://remix.ethereum.org/)
 - [Meteor-dapp-cosmo: Meteor dapp for building and vetting solidity contracts](https://github.com/SilentCicero/meteor-dapp-cosmo)
 - [Browser-Solidity : Browser based solidity contract compiler](https://github.com/chriseth/browser-solidity)
