@@ -67,6 +67,7 @@ decided that it has value.
 - [Blockchair: Universal blockchain explorer and search engine](https://blockchair.com)
 - [Address Checker: Identify malicious addresses and spam tokens](https://bac.nader.io)
 - [Arbitrage Inception: Cross-Chain Bridge & Swap Interface](https://arbitrage-inc.exchange/bridge) - Open-source cross-chain bridge and DeFi swap interface supporting Ethereum, BNB Chain, and Solana routing via Mayan Finance ([source code](https://github.com/arbincept/Arb-Inc-All-in-Dex))
+- [loopguard: Pendle PT & Morpho Blue DeFi Risk Simulator + MCP](https://github.com/adityawirawan002/loopguard) - Open-source (MIT) Pendle PT fixed-yield and Morpho Blue recursive lending loop / utilization risk simulator across Ethereum, Base, and Arbitrum with an MCP server.
 
 #### Ethereum Clients
 - [py-ethclient](https://github.com/tokamak-network/py-ethclient) - Python Ethereum execution client built from scratch — EVM (140+ opcodes), RLPx, eth/68, snap/1, full & snap sync, Engine API, and JSON-RPC.
