@@ -67,6 +67,7 @@ decided that it has value.
 - [Blockchair: Universal blockchain explorer and search engine](https://blockchair.com)
 - [Address Checker: Identify malicious addresses and spam tokens](https://bac.nader.io)
 - [Arbitrage Inception: Cross-Chain Bridge & Swap Interface](https://arbitrage-inc.exchange/bridge) - Open-source cross-chain bridge and DeFi swap interface supporting Ethereum, BNB Chain, and Solana routing via Mayan Finance ([source code](https://github.com/arbincept/Arb-Inc-All-in-Dex))
+- [OpenGrid: Non-Custodial Automated Trading Platform](https://opengrid.us) - Automated trading across multi-chain crypto and stocks, including Ethereum and other EVM chains, where users and AI agents can automate trading strategies. Self-custody is through the user's own cloud AWS KMS Policy Signer. Free paper trading: https://opengrid.us/paper-trading
 
 #### Ethereum Clients
 - [py-ethclient](https://github.com/tokamak-network/py-ethclient) - Python Ethereum execution client built from scratch — EVM (140+ opcodes), RLPx, eth/68, snap/1, full & snap sync, Engine API, and JSON-RPC.
