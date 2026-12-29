@@ -110,6 +110,7 @@ decided that it has value.
 - [Syllabus Ethereum](https://novicedock.com/learn/cryptocurrency/ethereum)
 - [useWeb3 - Learn web3 development](https://www.useweb3.xyz/)
 - [Storing Data on Ethereum Blockchain With Node.js](https://betterprogramming.pub/storing-data-on-ethereum-blockchain-with-node-js-643cb2961ebc)
+- [Kovexi - Free in-browser Solidity 0.8.28 & Cancun EVM learning lab with interactive visualizers, EVM-graded builds, and Uniswap V2 / Aave V3 code X-Rays](https://kovexi.xyz/)
 
 #### Blogs & Article threads
 - [Rise of the World Computer](http://www.svds.com/ethereum-the-rise-of-the-world-computer/#.Vs3MJboMMl0.facebook)
