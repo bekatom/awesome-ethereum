@@ -120,6 +120,7 @@ decided that it has value.
 - [Solidity Idiosyncrasies](https://github.com/miguelmota/solidity-idiosyncrasies)
 - [Best Practices for Smart Contract Development](https://yos.io/2019/11/10/smart-contract-development-best-practices/)
 - [Why decentralization matters](https://cdixon.org/2018/02/18/why-decentralization-matters)
+- [EVM L2 and cross-chain bridge security checklist (Hackerbane)](https://hackerbane.com/research/evm-l2-bridge-and-rollup-security-checklist)
 
 #### Books
 - [Ethereum Development with Go](https://goethereumbook.org/)
