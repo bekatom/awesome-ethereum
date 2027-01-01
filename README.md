@@ -42,6 +42,7 @@ decided that it has value.
 - [Ethereum on CoinMarketCap](https://coinmarketcap.com/currencies/ethereum/)
 - [Ethereum Market Registry File](https://github.com/Blockmodo/coin_registry/blob/master/coins/ETH.registry.json)
 - [Ethereum on Coinsamba](https://coinsamba.com/pt/bestprice/ETH-USD)
+- [Crypto Bubbles](https://cryptobubbles.org/) - Live bubble chart of Ethereum and 1,200 other coins sized by price change, with a heat map and coin pages.
 
 #### Videos
 
